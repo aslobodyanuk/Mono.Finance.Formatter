@@ -15,8 +15,8 @@ namespace Finance.Formatter.Tests
         {
             var files = new string[]
             {
-                "C:\\Users\\andrii.slobodianiuk\\Desktop\\report_09-06-23_15-17-33.csv",
-                "C:\\Users\\andrii.slobodianiuk\\Desktop\\report_09-06-23_15-17-12.csv"
+                "C:\\Users\\anslo\\Desktop\\report_10-02-26_18-02-36.xls",
+                "C:\\Users\\anslo\\Desktop\\report_10-02-26_18-03-21.xls"
             };
 
             var results = _processingService.ProcessData(files).OrderBy(x => x.Entry.DateTime).ToList();

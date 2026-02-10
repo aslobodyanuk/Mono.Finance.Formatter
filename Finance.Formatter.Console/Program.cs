@@ -39,11 +39,13 @@ namespace Finance.Formatter.Console
                 var exportService = ServiceProvider.GetRequiredService<ExportService>();
 
                 var processed = processingService.ProcessData(args);
-                exportService.ExportTransactions(processed, "C:\\Temp\\output2.xlsx");
+                var outputFilePath = FilePathHelper.GetTimestampedOutputPath();
+
+                exportService.ExportTransactions(processed, outputFilePath);
 
                 var psInfo = new ProcessStartInfo
                 {
-                    FileName = "C:\\Temp\\output2.xlsx",
+                    FileName = outputFilePath,
                     UseShellExecute = true
                 };
 
