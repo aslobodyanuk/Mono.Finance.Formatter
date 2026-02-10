@@ -4,25 +4,24 @@ using System.Text.Json;
 
 namespace Finance.Formatter.Tests
 {
-    [TestClass]
     public class DebugTests : TestBase
     {
         [AutoResolve] CSVParserService _csvParserService = null;
         [AutoResolve] ProcessingService _processingService = null;
 
-        [TestMethod]
+        [Fact]
         public async Task ParseGenericFile()
         {
             var files = new string[]
             {
-                "C:\\Users\\anslo\\Desktop\\report_10-02-26_18-02-36.xls",
-                "C:\\Users\\anslo\\Desktop\\report_10-02-26_18-03-21.xls"
+                "C:\\Users\\anslo\\Desktop\\report_10-02-26_19-17-46.csv", //Not FOP
+                "C:\\Users\\anslo\\Desktop\\report_10-02-26_19-18-04.csv" // FOP
             };
 
             var results = _processingService.ProcessData(files).OrderBy(x => x.Entry.DateTime).ToList();
         }
 
-        [TestMethod]
+        [Fact]
         public async Task ParseFopFile()
         {
             var filePath = "C:\\Users\\andrii.slobodianiuk\\Desktop\\report_09-06-23_15-17-33.csv";
@@ -32,7 +31,7 @@ namespace Finance.Formatter.Tests
             var json = JsonSerializer.Serialize(result);
         }
 
-        [TestMethod]
+        [Fact]
         public async Task ParseCardFile()
         {
             var filePath = "C:\\Users\\andrii.slobodianiuk\\Desktop\\report_09-06-23_15-17-12.csv";

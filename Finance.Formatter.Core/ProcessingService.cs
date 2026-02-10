@@ -1,4 +1,5 @@
-﻿using AutoMapper;
+﻿using System.Diagnostics;
+using AutoMapper;
 using Finance.Formatter.Models;
 using Finance.Formatter.Models.Config;
 using Finance.Formatter.Models.Enums;
@@ -87,6 +88,10 @@ namespace Finance.Formatter.Core
             if (input?.ExchangeRate > 0 && cardCurrency == Currency.USD)
             {
                 cardCurrencyEquivalent = input?.OperationAmount / input?.ExchangeRate;
+
+                // Egde case for income in USD, in this case exchange rate is not correct
+                if (input?.OperationAmount > 0 && input.Currency == Currency.USD.ToString())
+                    cardCurrencyEquivalent = input?.OperationAmount;
             }
 
             // FOP Exchange Rate seem to require multiplication
