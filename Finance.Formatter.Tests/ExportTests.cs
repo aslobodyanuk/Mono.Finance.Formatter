@@ -2,13 +2,12 @@ using Finance.Formatter.Core;
 
 namespace Finance.Formatter.Tests
 {
-    [TestClass]
     public class ExportTests : TestBase
     {
         [AutoResolve] ExportService _exportService = null;
         [AutoResolve] ProcessingService _processingService = null;
 
-        [TestMethod]
+        [Fact]
         public async Task ExportGenericFiles()
         {
             var exportFilePath = "C:\\temp\\output.xlsx";

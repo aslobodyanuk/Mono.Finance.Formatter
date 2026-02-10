@@ -1,10 +1,7 @@
-﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31611.283
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Finance.Formatter", "Finance.Formatter\Finance.Formatter.csproj", "{7774B2AC-266E-429D-9C4D-F7B388029D8F}"
-EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Finance.Formatter.Core", "Finance.Formatter.Core\Finance.Formatter.Core.csproj", "{1A0F77F7-A6C3-4747-9627-B7B5174C9DFF}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Finance.Formatter.Models", "Finance.Formatter.Models\Finance.Formatter.Models.csproj", "{0BC18385-7047-4220-92F3-0E89F23252C9}"
@@ -13,7 +10,7 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Finance.Formatter.Tests", "
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FastExcel", "FastExcel\FastExcel.csproj", "{BAA3C981-E020-41AC-A030-C28AE6D85367}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Finance.Formatter.Console", "Finance.Formatter.Console\Finance.Formatter.Console.csproj", "{F1EA106F-153F-49D2-9940-86640498D14D}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Finance.Formatter.Console", "Finance.Formatter.Console\Finance.Formatter.Console.csproj", "{F1EA106F-153F-49D2-9940-86640498D14D}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -21,12 +18,6 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{7774B2AC-266E-429D-9C4D-F7B388029D8F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{7774B2AC-266E-429D-9C4D-F7B388029D8F}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{7774B2AC-266E-429D-9C4D-F7B388029D8F}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
-		{7774B2AC-266E-429D-9C4D-F7B388029D8F}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{7774B2AC-266E-429D-9C4D-F7B388029D8F}.Release|Any CPU.Build.0 = Release|Any CPU
-		{7774B2AC-266E-429D-9C4D-F7B388029D8F}.Release|Any CPU.Deploy.0 = Release|Any CPU
 		{1A0F77F7-A6C3-4747-9627-B7B5174C9DFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{1A0F77F7-A6C3-4747-9627-B7B5174C9DFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1A0F77F7-A6C3-4747-9627-B7B5174C9DFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
